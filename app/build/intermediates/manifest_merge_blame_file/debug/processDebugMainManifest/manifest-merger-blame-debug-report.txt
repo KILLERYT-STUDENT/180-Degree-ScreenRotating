@@ -1,0 +1,170 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.rotate180"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Required to change system rotation settings -->
+12    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+12-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:6:5-7:47
+12-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:6:22-70
+13
+14    <!-- Required for the foreground service that keeps rotation alive -->
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:10:5-77
+15-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:10:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+16-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:11:5-89
+16-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:11:22-86
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:12:5-77
+17-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:12:22-74
+18    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+18-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:13:5-78
+18-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:13:22-75
+19
+20    <permission
+20-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+21        android:name="com.rotate180.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.rotate180.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:15:5-43:19
+27        android:allowBackup="true"
+27-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:16:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="true"
+31        android:icon="@mipmap/ic_launcher"
+31-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:17:9-43
+32        android:label="@string/app_name"
+32-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:18:9-41
+33        android:roundIcon="@mipmap/ic_launcher_round"
+33-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:19:9-54
+34        android:supportsRtl="true"
+34-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:20:9-35
+35        android:theme="@style/Theme.Rotate180" >
+35-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:21:9-47
+36        <activity
+36-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:23:9-31:20
+37            android:name="com.rotate180.MainActivity"
+37-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:24:13-41
+38            android:exported="true"
+38-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:25:13-36
+39            android:theme="@style/Theme.Rotate180" >
+39-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:26:13-51
+40            <intent-filter>
+40-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:27:13-30:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:28:17-69
+41-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:28:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:29:17-77
+43-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:29:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <!-- Foreground service that guards the 180° rotation setting -->
+48        <service
+48-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:34:9-41:19
+49            android:name="com.rotate180.RotationService"
+49-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:35:13-44
+50            android:exported="false"
+50-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:36:13-37
+51            android:foregroundServiceType="specialUse" >
+51-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:37:13-55
+52            <property
+52-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:38:13-40:125
+53                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+53-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:39:17-76
+54                android:value="Locks screen orientation system-wide to prevent other apps or launcher from resetting it." />
+54-->C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:40:17-122
+55        </service>
+56
+57        <activity
+57-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+58            android:name="androidx.compose.ui.tooling.PreviewActivity"
+58-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+59            android:exported="true" />
+59-->[androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+60
+61        <provider
+61-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+62            android:name="androidx.startup.InitializationProvider"
+62-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+63            android:authorities="com.rotate180.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+64            android:exported="false" >
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+65            <meta-data
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+67                android:value="androidx.startup" />
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+73                android:value="androidx.startup" />
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <receiver
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+78            android:directBootAware="false"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+79            android:enabled="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+80            android:exported="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+81            android:permission="android.permission.DUMP" >
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+93            </intent-filter>
+94        </receiver>
+95    </application>
+96
+97</manifest>

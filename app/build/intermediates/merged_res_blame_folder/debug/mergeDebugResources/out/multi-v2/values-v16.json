@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.rotate180.app-mergeDebugResources-2:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\NAVEEN\\.gradle\\caches\\transforms-4\\995718abbb597422d1a82bd475f3b7c9\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,336 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:2:1-45:12
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:2:1-45:12
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\253218feec32d7f9641f25b0befff044\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\9129d31f60022664657d25c88cf363a5\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\f5526c258bfc738fb882118070e69076\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\cca091270e70e42560efa6fcec61e18b\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ba87d888412db6cb881fea24ab0fa3b\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\1b53735569cf27249465ffaad0ba7e66\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\b0977eae3140b9d7c76503f3e7b15be6\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\177cc959de23dee4b2156010b7fbbd24\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\e515c1296f8fc2065f6d33f2e64665f4\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\35f71e97d7514774ecc17d3ebae1f99a\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\5a5ee998dca3431f445e2f645b04bd14\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a0064ff89d3bf9623dfb1cb1e81109ba\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\ce1ecd6a7e535c029780a09fbff256d5\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\c6758849d112de25dd463e5ac88cdd22\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\d3bfe8bf2ac991b71426ac19ea78e3cb\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\f634f8aa68f62dd8d67a2d02f143985f\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a290864c3f2733923bc6d571ebe5c74b\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\efcd4b5d33203505af4e5ac2559b5937\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\33f7243ec496cd158fe4358646388c3f\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fe638b998f825ddfbe95677ec7a1d73c\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8e2f75dcb325e6d4ee33b37c2f78de12\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8d8b9375d9e55d45096a0f4e9c6a6264\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\a8c5d88d53199c407b63022e79a9d1fd\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2be284725669c15f8f8f8748b40fd231\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2afd2812e7f79be68274719d8df80af8\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\7e87b4b978283dc17977049710104fc2\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\64c535ffb6e1b1b2e833d13818ea1a20\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4671f4ce5a759ea76b73c44a585acba5\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\9a0a6771770768116b8b2889520847f2\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\ba63b745c1fe0073c8321f09bdbba192\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\fd8fc771a3ebec7d754887070aaef16f\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\7f41799d98b01950a45e09a90b23401e\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fee2b7997f83a6c97392f802d52d0eec\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\976bc2741cea5a5e21d614f2d88caac1\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\c77c6d251651209e80067071bababda6\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\23863d1ba5c89eb08edec4b91be0a5ab\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8be0e114926ec98b76599bba8c9e6c83\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.WRITE_SETTINGS
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:6:5-7:47
+	tools:ignore
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:7:9-44
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:6:22-70
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:10:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:11:5-89
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:11:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:12:5-77
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:12:22-74
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:13:5-78
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:13:22-75
+application
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:15:5-43:19
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:15:5-43:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\976bc2741cea5a5e21d614f2d88caac1\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\976bc2741cea5a5e21d614f2d88caac1\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:20:9-35
+	android:label
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:18:9-41
+	android:roundIcon
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:19:9-54
+	android:icon
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:17:9-43
+	android:allowBackup
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:16:9-35
+	android:theme
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:21:9-47
+activity#com.rotate180.MainActivity
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:23:9-31:20
+	android:exported
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:26:13-51
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:24:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:27:13-30:29
+action#android.intent.action.MAIN
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:28:17-69
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:28:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:29:17-77
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:29:27-74
+service#com.rotate180.RotationService
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:34:9-41:19
+	android:exported
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:36:13-37
+	android:foregroundServiceType
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:37:13-55
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:35:13-44
+property#android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE
+ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:38:13-40:125
+	android:value
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:40:17-122
+	android:name
+		ADDED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml:39:17-76
+uses-sdk
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\253218feec32d7f9641f25b0befff044\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\253218feec32d7f9641f25b0befff044\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\9129d31f60022664657d25c88cf363a5\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\9129d31f60022664657d25c88cf363a5\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\f5526c258bfc738fb882118070e69076\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\f5526c258bfc738fb882118070e69076\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\cca091270e70e42560efa6fcec61e18b\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\cca091270e70e42560efa6fcec61e18b\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ba87d888412db6cb881fea24ab0fa3b\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ba87d888412db6cb881fea24ab0fa3b\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\1b53735569cf27249465ffaad0ba7e66\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\1b53735569cf27249465ffaad0ba7e66\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\b0977eae3140b9d7c76503f3e7b15be6\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\b0977eae3140b9d7c76503f3e7b15be6\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\177cc959de23dee4b2156010b7fbbd24\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\177cc959de23dee4b2156010b7fbbd24\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\e515c1296f8fc2065f6d33f2e64665f4\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\e515c1296f8fc2065f6d33f2e64665f4\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\35f71e97d7514774ecc17d3ebae1f99a\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\35f71e97d7514774ecc17d3ebae1f99a\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\5a5ee998dca3431f445e2f645b04bd14\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\5a5ee998dca3431f445e2f645b04bd14\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a0064ff89d3bf9623dfb1cb1e81109ba\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a0064ff89d3bf9623dfb1cb1e81109ba\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\ce1ecd6a7e535c029780a09fbff256d5\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\ce1ecd6a7e535c029780a09fbff256d5\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\c6758849d112de25dd463e5ac88cdd22\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\c6758849d112de25dd463e5ac88cdd22\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\d3bfe8bf2ac991b71426ac19ea78e3cb\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\d3bfe8bf2ac991b71426ac19ea78e3cb\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\f634f8aa68f62dd8d67a2d02f143985f\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\f634f8aa68f62dd8d67a2d02f143985f\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a290864c3f2733923bc6d571ebe5c74b\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\a290864c3f2733923bc6d571ebe5c74b\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\efcd4b5d33203505af4e5ac2559b5937\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] C:\Users\NAVEEN\.gradle\caches\transforms-4\efcd4b5d33203505af4e5ac2559b5937\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\33f7243ec496cd158fe4358646388c3f\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\33f7243ec496cd158fe4358646388c3f\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fe638b998f825ddfbe95677ec7a1d73c\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fe638b998f825ddfbe95677ec7a1d73c\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8e2f75dcb325e6d4ee33b37c2f78de12\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8e2f75dcb325e6d4ee33b37c2f78de12\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8d8b9375d9e55d45096a0f4e9c6a6264\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8d8b9375d9e55d45096a0f4e9c6a6264\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\a8c5d88d53199c407b63022e79a9d1fd\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\a8c5d88d53199c407b63022e79a9d1fd\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2be284725669c15f8f8f8748b40fd231\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2be284725669c15f8f8f8748b40fd231\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2afd2812e7f79be68274719d8df80af8\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\2afd2812e7f79be68274719d8df80af8\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\7e87b4b978283dc17977049710104fc2\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\7e87b4b978283dc17977049710104fc2\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\64c535ffb6e1b1b2e833d13818ea1a20\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\64c535ffb6e1b1b2e833d13818ea1a20\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4671f4ce5a759ea76b73c44a585acba5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4671f4ce5a759ea76b73c44a585acba5\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\9a0a6771770768116b8b2889520847f2\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\9a0a6771770768116b8b2889520847f2\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\ba63b745c1fe0073c8321f09bdbba192\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\ba63b745c1fe0073c8321f09bdbba192\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\fd8fc771a3ebec7d754887070aaef16f\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\fd8fc771a3ebec7d754887070aaef16f\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\7f41799d98b01950a45e09a90b23401e\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\7f41799d98b01950a45e09a90b23401e\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fee2b7997f83a6c97392f802d52d0eec\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fee2b7997f83a6c97392f802d52d0eec\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\976bc2741cea5a5e21d614f2d88caac1\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\976bc2741cea5a5e21d614f2d88caac1\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\c77c6d251651209e80067071bababda6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\c77c6d251651209e80067071bababda6\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\23863d1ba5c89eb08edec4b91be0a5ab\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\23863d1ba5c89eb08edec4b91be0a5ab\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8be0e114926ec98b76599bba8c9e6c83\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\8be0e114926ec98b76599bba8c9e6c83\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Coding-Projects\180 C - Rotate\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.rotate180.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.rotate180.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

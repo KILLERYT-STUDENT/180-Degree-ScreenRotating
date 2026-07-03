@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">180° Rotate</string>
+    <style name="Theme.Rotate180" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0F0B1E</item>
+        <item name="android:navigationBarColor">#0F0B1E</item>
+        <item name="android:windowBackground">#0F0B1E</item>
+    </style>
+</resources>

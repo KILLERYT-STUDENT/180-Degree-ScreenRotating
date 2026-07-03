@@ -1,0 +1,45 @@
+com.rotate180.app-resValues-0 C:\Coding-Projects\180 C - Rotate\app\build\generated\res\resValues\debug
+com.rotate180.app-packageDebugResources-1 C:\Coding-Projects\180 C - Rotate\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.rotate180.app-packageDebugResources-2 C:\Coding-Projects\180 C - Rotate\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.rotate180.app-debug-3 C:\Coding-Projects\180 C - Rotate\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.rotate180.app-debug-4 C:\Coding-Projects\180 C - Rotate\app\src\debug\res
+com.rotate180.app-main-5 C:\Coding-Projects\180 C - Rotate\app\src\main\res
+com.rotate180.app-profileinstaller-1.3.0-6 C:\Users\NAVEEN\.gradle\caches\transforms-4\06607bea83863d2b0ec18388123671aa\transformed\profileinstaller-1.3.0\res
+com.rotate180.app-foundation-layout-release-7 C:\Users\NAVEEN\.gradle\caches\transforms-4\177cc959de23dee4b2156010b7fbbd24\transformed\foundation-layout-release\res
+com.rotate180.app-material-ripple-release-8 C:\Users\NAVEEN\.gradle\caches\transforms-4\1b53735569cf27249465ffaad0ba7e66\transformed\material-ripple-release\res
+com.rotate180.app-core-runtime-2.2.0-9 C:\Users\NAVEEN\.gradle\caches\transforms-4\23863d1ba5c89eb08edec4b91be0a5ab\transformed\core-runtime-2.2.0\res
+com.rotate180.app-activity-1.8.2-10 C:\Users\NAVEEN\.gradle\caches\transforms-4\253218feec32d7f9641f25b0befff044\transformed\activity-1.8.2\res
+com.rotate180.app-lifecycle-runtime-ktx-2.7.0-11 C:\Users\NAVEEN\.gradle\caches\transforms-4\2afd2812e7f79be68274719d8df80af8\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.rotate180.app-lifecycle-viewmodel-2.7.0-12 C:\Users\NAVEEN\.gradle\caches\transforms-4\2be284725669c15f8f8f8748b40fd231\transformed\lifecycle-viewmodel-2.7.0\res
+com.rotate180.app-ui-release-13 C:\Users\NAVEEN\.gradle\caches\transforms-4\33f7243ec496cd158fe4358646388c3f\transformed\ui-release\res
+com.rotate180.app-animation-release-14 C:\Users\NAVEEN\.gradle\caches\transforms-4\35f71e97d7514774ecc17d3ebae1f99a\transformed\animation-release\res
+com.rotate180.app-savedstate-1.2.1-15 C:\Users\NAVEEN\.gradle\caches\transforms-4\4671f4ce5a759ea76b73c44a585acba5\transformed\savedstate-1.2.1\res
+com.rotate180.app-startup-runtime-1.1.1-16 C:\Users\NAVEEN\.gradle\caches\transforms-4\4d1c8eee25636c36e888535cff748dc2\transformed\startup-runtime-1.1.1\res
+com.rotate180.app-ui-tooling-data-release-17 C:\Users\NAVEEN\.gradle\caches\transforms-4\5a5ee998dca3431f445e2f645b04bd14\transformed\ui-tooling-data-release\res
+com.rotate180.app-savedstate-ktx-1.2.1-18 C:\Users\NAVEEN\.gradle\caches\transforms-4\64c535ffb6e1b1b2e833d13818ea1a20\transformed\savedstate-ktx-1.2.1\res
+com.rotate180.app-material-icons-core-release-19 C:\Users\NAVEEN\.gradle\caches\transforms-4\6ba87d888412db6cb881fea24ab0fa3b\transformed\material-icons-core-release\res
+com.rotate180.app-lifecycle-process-2.7.0-20 C:\Users\NAVEEN\.gradle\caches\transforms-4\6ec8f94750e246d84339058b7a08b84d\transformed\lifecycle-process-2.7.0\res
+com.rotate180.app-lifecycle-runtime-2.7.0-21 C:\Users\NAVEEN\.gradle\caches\transforms-4\7e87b4b978283dc17977049710104fc2\transformed\lifecycle-runtime-2.7.0\res
+com.rotate180.app-runtime-release-22 C:\Users\NAVEEN\.gradle\caches\transforms-4\7f41799d98b01950a45e09a90b23401e\transformed\runtime-release\res
+com.rotate180.app-ui-tooling-release-23 C:\Users\NAVEEN\.gradle\caches\transforms-4\8489db7f067761f19399f12770e0511f\transformed\ui-tooling-release\res
+com.rotate180.app-lifecycle-livedata-core-2.7.0-24 C:\Users\NAVEEN\.gradle\caches\transforms-4\8d8b9375d9e55d45096a0f4e9c6a6264\transformed\lifecycle-livedata-core-2.7.0\res
+com.rotate180.app-customview-poolingcontainer-1.0.0-25 C:\Users\NAVEEN\.gradle\caches\transforms-4\8e2f75dcb325e6d4ee33b37c2f78de12\transformed\customview-poolingcontainer-1.0.0\res
+com.rotate180.app-activity-ktx-1.8.2-26 C:\Users\NAVEEN\.gradle\caches\transforms-4\9129d31f60022664657d25c88cf363a5\transformed\activity-ktx-1.8.2\res
+com.rotate180.app-core-1.12.0-27 C:\Users\NAVEEN\.gradle\caches\transforms-4\995718abbb597422d1a82bd475f3b7c9\transformed\core-1.12.0\res
+com.rotate180.app-lifecycle-viewmodel-savedstate-2.7.0-28 C:\Users\NAVEEN\.gradle\caches\transforms-4\9a0a6771770768116b8b2889520847f2\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.rotate180.app-ui-unit-release-29 C:\Users\NAVEEN\.gradle\caches\transforms-4\a0064ff89d3bf9623dfb1cb1e81109ba\transformed\ui-unit-release\res
+com.rotate180.app-ui-graphics-release-30 C:\Users\NAVEEN\.gradle\caches\transforms-4\a290864c3f2733923bc6d571ebe5c74b\transformed\ui-graphics-release\res
+com.rotate180.app-lifecycle-viewmodel-ktx-2.7.0-31 C:\Users\NAVEEN\.gradle\caches\transforms-4\a8c5d88d53199c407b63022e79a9d1fd\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.rotate180.app-foundation-release-32 C:\Users\NAVEEN\.gradle\caches\transforms-4\b0977eae3140b9d7c76503f3e7b15be6\transformed\foundation-release\res
+com.rotate180.app-core-ktx-1.12.0-33 C:\Users\NAVEEN\.gradle\caches\transforms-4\ba63b745c1fe0073c8321f09bdbba192\transformed\core-ktx-1.12.0\res
+com.rotate180.app-ui-util-release-34 C:\Users\NAVEEN\.gradle\caches\transforms-4\c6758849d112de25dd463e5ac88cdd22\transformed\ui-util-release\res
+com.rotate180.app-material-release-35 C:\Users\NAVEEN\.gradle\caches\transforms-4\cca091270e70e42560efa6fcec61e18b\transformed\material-release\res
+com.rotate180.app-ui-text-release-36 C:\Users\NAVEEN\.gradle\caches\transforms-4\ce1ecd6a7e535c029780a09fbff256d5\transformed\ui-text-release\res
+com.rotate180.app-ui-geometry-release-37 C:\Users\NAVEEN\.gradle\caches\transforms-4\d3bfe8bf2ac991b71426ac19ea78e3cb\transformed\ui-geometry-release\res
+com.rotate180.app-animation-core-release-38 C:\Users\NAVEEN\.gradle\caches\transforms-4\e515c1296f8fc2065f6d33f2e64665f4\transformed\animation-core-release\res
+com.rotate180.app-activity-compose-1.8.2-39 C:\Users\NAVEEN\.gradle\caches\transforms-4\efcd4b5d33203505af4e5ac2559b5937\transformed\activity-compose-1.8.2\res
+com.rotate180.app-material3-release-40 C:\Users\NAVEEN\.gradle\caches\transforms-4\f5526c258bfc738fb882118070e69076\transformed\material3-release\res
+com.rotate180.app-ui-tooling-preview-release-41 C:\Users\NAVEEN\.gradle\caches\transforms-4\f634f8aa68f62dd8d67a2d02f143985f\transformed\ui-tooling-preview-release\res
+com.rotate180.app-emoji2-1.3.0-42 C:\Users\NAVEEN\.gradle\caches\transforms-4\fa58951aced3628749a00d5a4955bef2\transformed\emoji2-1.3.0\res
+com.rotate180.app-runtime-saveable-release-43 C:\Users\NAVEEN\.gradle\caches\transforms-4\fd8fc771a3ebec7d754887070aaef16f\transformed\runtime-saveable-release\res
+com.rotate180.app-annotation-experimental-1.4.0-44 C:\Users\NAVEEN\.gradle\caches\transforms-4\fee2b7997f83a6c97392f802d52d0eec\transformed\annotation-experimental-1.4.0\res
